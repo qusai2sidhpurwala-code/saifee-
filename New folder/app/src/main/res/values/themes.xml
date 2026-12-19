@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.SaifeeHardwareBilling" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#2447F5</item>
+        <item name="android:windowBackground">#F2F4FB</item>
+    </style>
+</resources>
